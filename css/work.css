@@ -64,3 +64,9 @@
 
 /* Portrait or poster heroes: show the whole image instead of cropping */
 .work-hero.is-contain img { object-fit: contain; max-height: 80vh; }
+
+/* Photo gallery on work pages */
+.work-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin: 8px 0 24px; }
+.work-gallery figure { margin: 0; }
+.work-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
+.work-gallery figcaption { font-family: var(--mono); font-size: 10px; letter-spacing: .04em; color: var(--snow30); margin-top: 6px; line-height: 1.5; }

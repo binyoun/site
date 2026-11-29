@@ -57,6 +57,7 @@
 .th-info    { position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 13px; }
 .th-t       { font-family: var(--heading); font-size: 13px; font-weight: 500; color: white; line-height: 1.3; margin-bottom: 3px; }
 .th-y       { font-family: var(--mono); font-size: 10px; font-weight: 500; color: rgba(255,255,255,.6); }
+.th-cr      { font-family: var(--mono); font-size: 10px; color: rgba(255,255,255,.6); margin-top: 2px; }
 .th-m       { font-size: 10px; color: rgba(255,255,255,.5); font-style: italic; margin-top: 2px; }
 .th-lk      { display: inline-flex; margin-top: 6px; font-family: var(--mono); font-size: 10px; font-weight: 500; color: #ff8fc8; }
 
@@ -77,6 +78,7 @@
 .th-pop-panel { width: 210px; flex-shrink: 0; padding: 24px; display: flex; flex-direction: column; justify-content: center; background: white; }
 .th-pop-t   { font-family: var(--heading); font-size: 19px; font-weight: 500; color: var(--ink); line-height: 1.3; margin-bottom: 8px; }
 .th-pop-y   { font-family: var(--mono); font-size: 12px; color: var(--ink30); }
+.th-pop-cr  { font-family: var(--mono); font-size: 12px; color: var(--ink30); margin-top: 2px; }
 .th-pop-m   { font-size: 12px; color: var(--ink30); font-style: italic; margin-top: 4px; }
 .th-pop-lk  { display: inline-flex; margin-top: 12px; font-family: var(--mono); font-size: 12px; font-weight: 500; color: #b5006b; }
 .th-pop-close {

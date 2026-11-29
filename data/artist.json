@@ -1,13 +1,38 @@
 {
   "_note": "Edit this file in Obsidian to update the Artist island. Images go in /image/",
+  "selected": [
+    "/artist/circulation/",
+    "/artist/uncanny-garden/",
+    "/artist/loc/",
+    "/artist/su-where-the-moon-rests/",
+    "/artist/sacred-tree/",
+    "/artist/gelora/",
+    "/artist/warmest-night/",
+    "/artist/butterflying/",
+    "/artist/breathscape/",
+    "/artist/projective-verse-of-o/",
+    "/artist/abyss/",
+    "/artist/motherisland/",
+    "/artist/open-your-window/"
+  ],
   "current": [
+    {
+      "title": "Circulation",
+      "year": "2026",
+      "cat": "installation participatory",
+      "image": "image/circulation-showcase.webp",
+      "still": "image/circulation-showcase.jpg",
+      "link": "/artist/circulation/",
+      "medium": "Interactive installation, sensing cups, light and water"
+    },
     {
       "title": "Uncanny Garden",
       "year": "2026",
       "cat": "ar-xr participatory",
       "image": "image/uncannygarden.webp",
       "link": "/artist/uncanny-garden/",
-      "still": "image/uncannygarden.jpg"
+      "still": "image/uncannygarden.jpg",
+      "credit": "with Randi Matushevitz and Gustavo Guzmán"
     },
     {
       "title": "Sacred Tree: Summoning Gelora (신목, 神木)",
@@ -98,7 +123,8 @@
       "image": "image/butterflying.webp",
       "link": "/artist/butterflying/",
       "still": "image/stills/butterflying.jpg",
-      "cat": "installation"
+      "cat": "installation",
+      "credit": "with Josh Zubkoff"
     },
     {
       "title": "Projective Verse of ㅇ",
@@ -120,7 +146,8 @@
       "image": "image/abyss.webp",
       "link": "/artist/abyss/",
       "still": "image/stills/abyss.jpg",
-      "cat": "installation"
+      "cat": "installation",
+      "credit": "with Josh Zubkoff"
     },
     {
       "title": "Open your Window",
@@ -202,7 +229,8 @@
       "medium": "Printed Gelora on velvet fabric, dried branch, wood frame with glass",
       "image": "image/warmest.jpg",
       "link": "/artist/warmest-night/",
-      "cat": "sculpture"
+      "cat": "sculpture",
+      "credit": "Collection: USU, CSULB"
     },
     {
       "title": "The Lamp",
@@ -238,7 +266,7 @@
       "cat": "lens"
     },
     {
-      "title": "Be@IT",
+      "title": "BE@T It",
       "year": "2017",
       "image": "image/beait.webp",
       "link": "/artist/beait/",

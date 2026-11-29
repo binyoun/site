@@ -66,6 +66,7 @@ function buildThumbs(works, squareImg = false) {
         <div class="th-info">
           <p class="th-t">${w.title}</p>
           <p class="th-y">${w.year}</p>
+          ${w.credit ? `<p class="th-cr">${w.credit}</p>` : ''}
         </div>
       </div>
       <div class="th-pop">
@@ -74,6 +75,7 @@ function buildThumbs(works, squareImg = false) {
         <div class="th-pop-panel">
           <p class="th-pop-t">${w.title}</p>
           <p class="th-pop-y">${w.year}</p>
+          ${w.credit ? `<p class="th-pop-cr">${w.credit}</p>` : ''}
           ${w.medium ? `<p class="th-pop-m">${w.medium}</p>` : ''}
           ${w.link ? `<span class="th-pop-lk">${isInternal ? 'View work &#x2192;' : 'View &#x2197;'}</span>` : ''}
         </div>
@@ -96,6 +98,12 @@ function buildAccordion(title, items) {
 async function renderArtist() {
   const data = await fetch('/data/artist.json').then(r => r.json());
 
+  // Selected works: a list of work-page links, resolved against the other rows
+  const byLink = {};
+  ['current', 'installations', 'sculptures', 'lens'].forEach(k =>
+    (data[k] || []).forEach(w => { if (w.link && !byLink[w.link]) byLink[w.link] = w; }));
+  const selected = (data.selected || []).map(l => byLink[l]).filter(Boolean);
+  set('a-selected', buildThumbs(selected));
   set('a-current', buildThumbs(data.current));
   set('a-studio',  buildStudio(data.studio || []));
   set('a-install', buildThumbs(data.installations));
