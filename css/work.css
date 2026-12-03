@@ -74,3 +74,8 @@
 /* Small supporting thumbnails */
 .work-thumbs { display: flex; gap: 10px; margin: 4px 0 24px; }
 .work-thumbs img { width: 200px; max-width: 48%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block; }
+
+/* Gallery that keeps each photo's own proportions (portrait and landscape) */
+.work-gallery.is-natural { display: block; columns: 2 240px; column-gap: 12px; }
+.work-gallery.is-natural figure { break-inside: avoid; margin: 0 0 14px; }
+.work-gallery.is-natural img { aspect-ratio: auto; height: auto; }
