@@ -135,14 +135,6 @@
       "cat": "installation poetry"
     },
     {
-      "title": "Through Islands",
-      "year": "2023",
-      "image": "image/through-islands-showcase.webp?v=3",
-      "still": "image/through-islands-showcase.jpg?v=3",
-      "link": "/artist/through-islands/",
-      "cat": "installation"
-    },
-    {
       "title": "Abyss",
       "year": "2022",
       "image": "image/abyss.webp",
@@ -273,6 +265,14 @@
       "image": "image/beait.webp",
       "link": "/artist/beait/",
       "still": "image/stills/beait.jpg",
+      "cat": "lens"
+    },
+    {
+      "title": "Through Islands",
+      "year": "2023",
+      "image": "image/through-islands-showcase.webp?v=3",
+      "still": "image/through-islands-showcase.jpg?v=3",
+      "link": "/artist/through-islands/",
       "cat": "lens"
     }
   ],
