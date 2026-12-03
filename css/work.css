@@ -73,4 +73,4 @@
 
 /* Small supporting thumbnails */
 .work-thumbs { display: flex; gap: 10px; margin: 4px 0 24px; }
-.work-thumbs img { width: 150px; max-width: 30%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; display: block; }
+.work-thumbs img { height: 110px; width: auto; max-width: 48%; object-fit: contain; border-radius: 4px; display: block; }
